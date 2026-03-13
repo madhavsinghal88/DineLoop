@@ -1,0 +1,586 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>DineLoop | Turn Strangers Into Friends Over Dinner</title>
+  <meta name="description"
+    content="Join curated weekly dinners where strangers become friends. No bios, no resumes, just people. Experience human connection with DineLoop." />
+  <meta property="og:title" content="DineLoop | Weekly Social Dinners" />
+  <meta property="og:description"
+    content="Meet new people every week at curated dinners. The social experience turning strangers into friends." />
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Antonio:wght@400;500;600;700&family=Archivo+Narrow:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap"
+    rel="stylesheet" />
+
+  <!-- GSAP + ScrollTrigger -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js" defer></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js" defer></script>
+
+  <!-- Lenis Smooth Scroll -->
+  <script src="https://unpkg.com/lenis@1.1.18/dist/lenis.min.js" defer></script>
+
+  <!-- Styles -->
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+
+  <!-- ==================== PRELOADER ==================== -->
+  <div class="preloader" id="preloader">
+    <div class="preloader-text" id="preloader-text">
+      <span>D</span><span>I</span><span>N</span><span>E</span><span>L</span><span>O</span><span>O</span><span>P</span>
+    </div>
+  </div>
+
+  <!-- ==================== NAVIGATION ==================== -->
+  <nav class="navbar" id="navbar">
+    <div class="container">
+      <a href="#" class="nav-logo">Dine<span>Loop</span></a>
+      <div class="nav-links" id="nav-links">
+        <a href="#how-it-works">How It Works</a>
+        <a href="#experiences">Experiences</a>
+        <a href="#community">Community</a>
+        <a href="#cities">Cities</a>
+        <a href="#faq">FAQ</a>
+        <a href="#" class="nav-cta">Join a Dinner</a>
+      </div>
+      <div class="mobile-toggle" id="mobile-toggle">
+        <span></span>
+        <span></span>
+        <span></span>
+      </div>
+    </div>
+  </nav>
+
+  <!-- ==================== HERO ==================== -->
+  <section class="hero" id="hero">
+    <div class="hero-visual">
+      <div class="hero-bg">
+        <img src="assets/hero-bg.png" alt="Friends enjoying dinner together" loading="eager" />
+      </div>
+      <div class="hero-overlay"></div>
+      <div class="hero-content">
+        <h1>
+          <span class="line"><span class="line-inner">The Weekly Gatherings</span></span>
+          <span class="line"><span class="line-inner">Turning Strangers</span></span>
+          <span class="line"><span class="line-inner">Into Friends</span></span>
+        </h1>
+        <p class="hero-subtitle">
+          No bios. No resumes. Just people.<br />
+          Meet new humans every week at curated dinners.
+        </p>
+        <div class="hero-buttons">
+          <a href="#" class="btn btn-accent">Join a Dinner</a>
+          <a href="#how-it-works" class="btn btn-secondary">How It Works</a>
+        </div>
+      </div>
+      <div class="scroll-indicator" id="scroll-indicator">
+        <span class="arrow">&#8595;</span>
+        Discover the Experience
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== P1: HOW IT WORKS ==================== -->
+  <section class="section" id="how-it-works">
+    <div class="container">
+      <div class="section-header reveal">
+        <p class="eyebrow">How It Works</p>
+        <h2>Meet New People<br />Over Dinner</h2>
+        <p>
+          Answer a few questions. We match you with five strangers.<br />
+          Meet every Wednesday for dinner. It is that simple.
+        </p>
+      </div>
+      <div class="steps-grid">
+        <div class="step-card reveal">
+          <div class="step-icon">
+            <svg viewBox="0 0 48 48" xmlns="http://www.w3.org/2000/svg">
+              <circle cx="24" cy="14" r="8" />
+              <path d="M8 42c0-8.837 7.163-16 16-16s16 7.163 16 16" />
+              <path d="M34 10l4 4-4 4" />
+              <line x1="24" y1="14" x2="38" y2="14" />
+            </svg>
+          </div>
+          <div class="step-number">01</div>
+          <h3>Create Profile</h3>
+          <p>Tell us about your interests, passions, and what makes you curious. Takes under 2 minutes.</p>
+        </div>
+        <div class="step-card reveal">
+          <div class="step-icon">
+            <svg viewBox="0 0 48 48" xmlns="http://www.w3.org/2000/svg">
+              <circle cx="16" cy="16" r="6" />
+              <circle cx="32" cy="16" r="6" />
+              <circle cx="24" cy="30" r="6" />
+              <path d="M20 20l4 4" />
+              <path d="M28 20l-4 4" />
+              <path d="M16 36c0-4 8-4 8-4s8 0 8 4" />
+            </svg>
+          </div>
+          <div class="step-number">02</div>
+          <h3>Get Matched</h3>
+          <p>Our algorithm finds your ideal dinner companions based on personality and shared curiosity.</p>
+        </div>
+        <div class="step-card reveal">
+          <div class="step-icon">
+            <svg viewBox="0 0 48 48" xmlns="http://www.w3.org/2000/svg">
+              <rect x="8" y="20" width="32" height="20" rx="4" />
+              <path d="M12 28h8" />
+              <path d="M12 34h6" />
+              <circle cx="34" cy="28" r="3" />
+              <path d="M16 20v-6a8 8 0 0116 0v6" />
+            </svg>
+          </div>
+          <div class="step-number">03</div>
+          <h3>Meet at Dinner</h3>
+          <p>Show up Wednesday evening at the selected restaurant. Share stories, laugh, and connect.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== P2: EXPERIENCE CATEGORIES ==================== -->
+  <section class="section" id="experiences">
+    <div class="container">
+      <div class="section-header reveal">
+        <p class="eyebrow">Our Experiences</p>
+        <h2>Choose Your<br />Social Adventure</h2>
+        <p>From curated dinners to casual weekend brunches, find the perfect way to meet your next great friend.</p>
+      </div>
+      <div class="categories-grid">
+        <div class="category-card reveal">
+          <img src="assets/category-dinners.png" alt="Curated dinner experience" loading="lazy" />
+          <div class="category-overlay">
+            <h3>Dinners</h3>
+            <p>The signature experience. Five strangers, one table, endless conversation. Every Wednesday evening.</p>
+            <a href="#" class="btn btn-accent">Explore</a>
+          </div>
+        </div>
+        <div class="category-card reveal">
+          <img src="assets/category-drinks.png" alt="Social drinks experience" loading="lazy" />
+          <div class="category-overlay">
+            <h3>Drinks</h3>
+            <p>A more casual vibe. Meet new people over craft cocktails at the best bars in your city.</p>
+            <a href="#" class="btn btn-accent">Explore</a>
+          </div>
+        </div>
+        <div class="category-card reveal">
+          <img src="assets/category-brunch.png" alt="Weekend brunch experience" loading="lazy" />
+          <div class="category-overlay">
+            <h3>Brunch</h3>
+            <p>Weekend mornings done right. Great food, great coffee, and even better company.</p>
+            <a href="#" class="btn btn-accent">Explore</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== P3: SOCIAL PROOF ==================== -->
+  <section class="section social-proof" id="community">
+    <div class="container">
+      <div class="section-header reveal">
+        <p class="eyebrow">Our Community</p>
+        <h2>Favored by<br />Our Community</h2>
+        <p>Hundreds of thousands of real connections. No algorithms, no screens, just humans being human.</p>
+      </div>
+      <div class="stats-grid">
+        <div class="stat-item reveal">
+          <span class="stat-number" data-target="300000" data-suffix="+">0</span>
+          <span class="stat-label">People Connected</span>
+        </div>
+        <div class="stat-item reveal">
+          <span class="stat-number" data-target="3000000" data-suffix="+">0</span>
+          <span class="stat-label">Conversations Shared</span>
+        </div>
+        <div class="stat-item reveal">
+          <span class="stat-number" data-target="120" data-suffix="+">0</span>
+          <span class="stat-label">Cities Worldwide</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== P4: GLOBAL MAP ==================== -->
+  <section class="section map-section" id="cities">
+    <div class="container">
+      <div class="section-header reveal">
+        <p class="eyebrow">Where We Are</p>
+        <h2>Find Your City</h2>
+        <p>Dinners happening every week across 120+ cities. Find yours and join the table.</p>
+      </div>
+      <div class="map-container reveal">
+        <svg class="map-svg" viewBox="0 0 900 500" xmlns="http://www.w3.org/2000/svg">
+          <!-- Simplified world map paths -->
+          <defs>
+            <linearGradient id="mapGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+              <stop offset="0%" style="stop-color:#f0f0f0;stop-opacity:1" />
+              <stop offset="100%" style="stop-color:#e5e5e5;stop-opacity:1" />
+            </linearGradient>
+          </defs>
+
+          <!-- Continents (simplified) -->
+          <!-- North America -->
+          <path
+            d="M100,80 Q120,60 180,70 Q220,60 240,90 Q260,80 280,100 Q260,130 280,160 Q260,180 240,200 Q230,210 220,200 Q200,220 180,200 Q160,210 140,190 Q120,200 100,180 Q90,160 80,140 Q90,120 100,100 Z"
+            fill="url(#mapGrad)" stroke="#ddd" stroke-width="0.5" />
+          <!-- South America -->
+          <path
+            d="M220,240 Q240,230 260,250 Q270,280 260,320 Q250,360 240,380 Q230,390 220,370 Q210,350 200,330 Q200,290 210,260 Z"
+            fill="url(#mapGrad)" stroke="#ddd" stroke-width="0.5" />
+          <!-- Europe -->
+          <path
+            d="M400,70 Q420,55 460,60 Q490,55 510,70 Q520,90 510,110 Q490,120 470,130 Q450,120 430,130 Q410,120 400,100 Z"
+            fill="url(#mapGrad)" stroke="#ddd" stroke-width="0.5" />
+          <!-- Africa -->
+          <path
+            d="M430,150 Q460,140 490,150 Q510,180 520,220 Q510,270 500,310 Q480,340 460,330 Q440,320 430,290 Q420,250 420,210 Q425,180 430,150 Z"
+            fill="url(#mapGrad)" stroke="#ddd" stroke-width="0.5" />
+          <!-- Asia -->
+          <path
+            d="M530,60 Q580,40 640,50 Q700,45 750,70 Q780,100 770,140 Q750,170 720,180 Q690,170 660,180 Q630,170 600,180 Q570,160 550,130 Q530,100 530,60 Z"
+            fill="url(#mapGrad)" stroke="#ddd" stroke-width="0.5" />
+          <!-- Australia -->
+          <path d="M700,300 Q740,290 770,310 Q780,340 770,360 Q750,370 720,360 Q700,340 700,300 Z" fill="url(#mapGrad)"
+            stroke="#ddd" stroke-width="0.5" />
+
+          <!-- City Markers -->
+          <g class="map-marker" data-city="Paris">
+            <circle class="marker-pulse" cx="448" cy="88" r="5" />
+            <circle class="marker-dot" cx="448" cy="88" r="5" />
+            <text x="448" y="76">Paris</text>
+          </g>
+          <g class="map-marker" data-city="London">
+            <circle class="marker-pulse" cx="430" cy="78" r="5" />
+            <circle class="marker-dot" cx="430" cy="78" r="5" />
+            <text x="430" y="66">London</text>
+          </g>
+          <g class="map-marker" data-city="Berlin">
+            <circle class="marker-pulse" cx="472" cy="80" r="5" />
+            <circle class="marker-dot" cx="472" cy="80" r="5" />
+            <text x="472" y="68">Berlin</text>
+          </g>
+          <g class="map-marker" data-city="New York">
+            <circle class="marker-pulse" cx="210" cy="110" r="5" />
+            <circle class="marker-dot" cx="210" cy="110" r="5" />
+            <text x="210" y="98">New York</text>
+          </g>
+          <g class="map-marker" data-city="Barcelona">
+            <circle class="marker-pulse" cx="435" cy="102" r="5" />
+            <circle class="marker-dot" cx="435" cy="102" r="5" />
+            <text x="435" y="116">Barcelona</text>
+          </g>
+          <g class="map-marker" data-city="Milan">
+            <circle class="marker-pulse" cx="460" cy="96" r="5" />
+            <circle class="marker-dot" cx="460" cy="96" r="5" />
+            <text x="460" y="110">Milan</text>
+          </g>
+        </svg>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== P5: TESTIMONIALS ==================== -->
+  <section class="testimonials-section" id="testimonials">
+    <div class="testimonials-bg">
+      <img src="assets/testimonial-bg.png" alt="Community dinner gathering" loading="lazy" />
+    </div>
+    <div class="testimonials-content">
+      <div class="container">
+        <div class="section-header reveal">
+          <p class="eyebrow" style="color: var(--accent);">What People Say</p>
+          <h2 style="color: #fff;">Stories From<br />Our Tables</h2>
+        </div>
+        <div class="testimonial-slider reveal" id="testimonial-slider">
+          <div class="testimonial-track" id="testimonial-track">
+            <div class="testimonial-card">
+              <div class="testimonial-stars">
+                <svg viewBox="0 0 20 20">
+                  <polygon points="10,1 12.9,7 19.5,7.6 14.5,12 16,18.5 10,15 4,18.5 5.5,12 0.5,7.6 7.1,7" />
+                </svg>
+                <svg viewBox="0 0 20 20">
+                  <polygon points="10,1 12.9,7 19.5,7.6 14.5,12 16,18.5 10,15 4,18.5 5.5,12 0.5,7.6 7.1,7" />
+                </svg>
+                <svg viewBox="0 0 20 20">
+                  <polygon points="10,1 12.9,7 19.5,7.6 14.5,12 16,18.5 10,15 4,18.5 5.5,12 0.5,7.6 7.1,7" />
+                </svg>
+                <svg viewBox="0 0 20 20">
+                  <polygon points="10,1 12.9,7 19.5,7.6 14.5,12 16,18.5 10,15 4,18.5 5.5,12 0.5,7.6 7.1,7" />
+                </svg>
+                <svg viewBox="0 0 20 20">
+                  <polygon points="10,1 12.9,7 19.5,7.6 14.5,12 16,18.5 10,15 4,18.5 5.5,12 0.5,7.6 7.1,7" />
+                </svg>
+              </div>
+              <blockquote>"I walked in knowing nobody and left with five new friends. We still meet every month. This
+                changed my social life completely."</blockquote>
+              <div class="testimonial-author">Sophie Laurent</div>
+              <div class="testimonial-city">Paris, France</div>
+            </div>
+            <div class="testimonial-card">
+              <div class="testimonial-stars">
+                <svg viewBox="0 0 20 20">
+                  <polygon points="10,1 12.9,7 19.5,7.6 14.5,12 16,18.5 10,15 4,18.5 5.5,12 0.5,7.6 7.1,7" />
+                </svg>
+                <svg viewBox="0 0 20 20">
+                  <polygon points="10,1 12.9,7 19.5,7.6 14.5,12 16,18.5 10,15 4,18.5 5.5,12 0.5,7.6 7.1,7" />
+                </svg>
+                <svg viewBox="0 0 20 20">
+                  <polygon points="10,1 12.9,7 19.5,7.6 14.5,12 16,18.5 10,15 4,18.5 5.5,12 0.5,7.6 7.1,7" />
+                </svg>
+                <svg viewBox="0 0 20 20">
+                  <polygon points="10,1 12.9,7 19.5,7.6 14.5,12 16,18.5 10,15 4,18.5 5.5,12 0.5,7.6 7.1,7" />
+                </svg>
+                <svg viewBox="0 0 20 20">
+                  <polygon points="10,1 12.9,7 19.5,7.6 14.5,12 16,18.5 10,15 4,18.5 5.5,12 0.5,7.6 7.1,7" />
+                </svg>
+              </div>
+              <blockquote>"Moving to a new city felt isolating until I found DineLoop. Now Wednesday is my favorite
+                night of the week. Truly life changing."</blockquote>
+              <div class="testimonial-author">Marcus Chen</div>
+              <div class="testimonial-city">London, UK</div>
+            </div>
+            <div class="testimonial-card">
+              <div class="testimonial-stars">
+                <svg viewBox="0 0 20 20">
+                  <polygon points="10,1 12.9,7 19.5,7.6 14.5,12 16,18.5 10,15 4,18.5 5.5,12 0.5,7.6 7.1,7" />
+                </svg>
+                <svg viewBox="0 0 20 20">
+                  <polygon points="10,1 12.9,7 19.5,7.6 14.5,12 16,18.5 10,15 4,18.5 5.5,12 0.5,7.6 7.1,7" />
+                </svg>
+                <svg viewBox="0 0 20 20">
+                  <polygon points="10,1 12.9,7 19.5,7.6 14.5,12 16,18.5 10,15 4,18.5 5.5,12 0.5,7.6 7.1,7" />
+                </svg>
+                <svg viewBox="0 0 20 20">
+                  <polygon points="10,1 12.9,7 19.5,7.6 14.5,12 16,18.5 10,15 4,18.5 5.5,12 0.5,7.6 7.1,7" />
+                </svg>
+                <svg viewBox="0 0 20 20">
+                  <polygon points="10,1 12.9,7 19.5,7.6 14.5,12 16,18.5 10,15 4,18.5 5.5,12 0.5,7.6 7.1,7" />
+                </svg>
+              </div>
+              <blockquote>"The matching algorithm is incredible. Every dinner feels like the universe brought together
+                exactly the right people at exactly the right time."</blockquote>
+              <div class="testimonial-author">Elena Rodriguez</div>
+              <div class="testimonial-city">Barcelona, Spain</div>
+            </div>
+            <div class="testimonial-card">
+              <div class="testimonial-stars">
+                <svg viewBox="0 0 20 20">
+                  <polygon points="10,1 12.9,7 19.5,7.6 14.5,12 16,18.5 10,15 4,18.5 5.5,12 0.5,7.6 7.1,7" />
+                </svg>
+                <svg viewBox="0 0 20 20">
+                  <polygon points="10,1 12.9,7 19.5,7.6 14.5,12 16,18.5 10,15 4,18.5 5.5,12 0.5,7.6 7.1,7" />
+                </svg>
+                <svg viewBox="0 0 20 20">
+                  <polygon points="10,1 12.9,7 19.5,7.6 14.5,12 16,18.5 10,15 4,18.5 5.5,12 0.5,7.6 7.1,7" />
+                </svg>
+                <svg viewBox="0 0 20 20">
+                  <polygon points="10,1 12.9,7 19.5,7.6 14.5,12 16,18.5 10,15 4,18.5 5.5,12 0.5,7.6 7.1,7" />
+                </svg>
+                <svg viewBox="0 0 20 20">
+                  <polygon points="10,1 12.9,7 19.5,7.6 14.5,12 16,18.5 10,15 4,18.5 5.5,12 0.5,7.6 7.1,7" />
+                </svg>
+              </div>
+              <blockquote>"As an introvert, this was the perfect low-pressure way to expand my circle. The format makes
+                conversation flow naturally. I have been 12 times now."</blockquote>
+              <div class="testimonial-author">Liam Becker</div>
+              <div class="testimonial-city">Berlin, Germany</div>
+            </div>
+          </div>
+          <div class="testimonial-nav" id="testimonial-nav">
+            <button class="testimonial-dot active" data-index="0" aria-label="Slide 1"></button>
+            <button class="testimonial-dot" data-index="1" aria-label="Slide 2"></button>
+            <button class="testimonial-dot" data-index="2" aria-label="Slide 3"></button>
+            <button class="testimonial-dot" data-index="3" aria-label="Slide 4"></button>
+          </div>
+          <div class="testimonial-arrows">
+            <button class="testimonial-arrow" id="prev-testimonial" aria-label="Previous testimonial">&#8592;</button>
+            <button class="testimonial-arrow" id="next-testimonial" aria-label="Next testimonial">&#8594;</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== P6: FAQ ==================== -->
+  <section class="section faq-section" id="faq">
+    <div class="container">
+      <div class="section-header reveal">
+        <p class="eyebrow">Questions</p>
+        <h2>Frequently<br />Asked</h2>
+      </div>
+      <div class="faq-list">
+        <div class="faq-item reveal">
+          <button class="faq-question" id="faq-q-1">
+            What is DineLoop?
+            <span class="faq-icon">+</span>
+          </button>
+          <div class="faq-answer" id="faq-a-1">
+            <div class="faq-answer-inner">
+              <p>DineLoop is a social experience that matches you with five strangers for dinner every Wednesday
+                evening. Our algorithm pairs people based on personality, interests, and curiosity to create meaningful
+                connections over great food and conversation.</p>
+            </div>
+          </div>
+        </div>
+        <div class="faq-item reveal">
+          <button class="faq-question" id="faq-q-2">
+            How are matches made?
+            <span class="faq-icon">+</span>
+          </button>
+          <div class="faq-answer" id="faq-a-2">
+            <div class="faq-answer-inner">
+              <p>When you sign up, you answer a short personality questionnaire. Our matching algorithm analyzes
+                responses across multiple dimensions to find the most complementary group of six people. We consider
+                everything from communication style to shared interests to ensure dynamic, flowing conversation.</p>
+            </div>
+          </div>
+        </div>
+        <div class="faq-item reveal">
+          <button class="faq-question" id="faq-q-3">
+            Where do dinners happen?
+            <span class="faq-icon">+</span>
+          </button>
+          <div class="faq-answer" id="faq-a-3">
+            <div class="faq-answer-inner">
+              <p>We partner with carefully selected restaurants in each city. You will receive your restaurant
+                assignment on Wednesday morning. All restaurants are vetted for atmosphere, food quality, and
+                hospitality to ensure a great experience.</p>
+            </div>
+          </div>
+        </div>
+        <div class="faq-item reveal">
+          <button class="faq-question" id="faq-q-4">
+            How much does it cost?
+            <span class="faq-icon">+</span>
+          </button>
+          <div class="faq-answer" id="faq-a-4">
+            <div class="faq-answer-inner">
+              <p>The DineLoop experience starts from a small participation fee that covers the matching, organization,
+                and table reservation. Each person pays for their own food and drinks at the restaurant. Subscriptions
+                offer the best value for regular attendees.</p>
+            </div>
+          </div>
+        </div>
+        <div class="faq-item reveal">
+          <button class="faq-question" id="faq-q-5">
+            Can I come with friends?
+            <span class="faq-icon">+</span>
+          </button>
+          <div class="faq-answer" id="faq-a-5">
+            <div class="faq-answer-inner">
+              <p>The entire magic of DineLoop is meeting people you have never met before. That is why everyone comes
+                alone. But do not worry, the experience is designed to make conversation easy and natural from the very
+                first moment.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== CTA BANNER ==================== -->
+  <section class="section social-proof" style="padding: 80px 0;">
+    <div class="container" style="text-align: center;">
+      <div class="reveal">
+        <h2 style="color: #fff; margin-bottom: 20px;">Ready to Meet<br />Your Next Great Friend?</h2>
+        <p style="color: rgba(255,255,255,0.6); max-width: 500px; margin: 0 auto 32px; font-size: 1.15rem;">
+          Your next meaningful conversation is one Wednesday away. Join 300,000+ people who already said yes.
+        </p>
+        <a href="#" class="btn btn-accent" style="font-size: 1.1rem; padding: 16px 40px;">Join a Dinner Now</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== FOOTER ==================== -->
+  <footer class="footer" id="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="#" class="nav-logo">Dine<span>Loop</span></a>
+          <p>Turning strangers into friends, one dinner at a time. Join the world's largest social dining community.</p>
+          <div class="footer-social">
+            <a href="#" aria-label="Instagram">
+              <svg viewBox="0 0 24 24">
+                <path
+                  d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z" />
+              </svg>
+            </a>
+            <a href="#" aria-label="TikTok">
+              <svg viewBox="0 0 24 24">
+                <path
+                  d="M12.525.02c1.31-.02 2.61-.01 3.91-.02.08 1.53.63 3.09 1.75 4.17 1.12 1.11 2.7 1.62 4.24 1.79v4.03c-1.44-.05-2.89-.35-4.2-.97-.57-.26-1.1-.59-1.62-.93-.01 2.92.01 5.84-.02 8.75-.08 1.4-.54 2.79-1.35 3.94-1.31 1.92-3.58 3.17-5.91 3.21-1.43.08-2.86-.31-4.08-1.03-2.02-1.19-3.44-3.37-3.65-5.71-.02-.5-.03-1-.01-1.49.18-1.9 1.12-3.72 2.58-4.96 1.66-1.44 3.98-2.13 6.15-1.72.02 1.48-.04 2.96-.04 4.44-.99-.32-2.15-.23-3.02.37-.63.41-1.11 1.04-1.36 1.75-.21.51-.15 1.07-.14 1.61.24 1.64 1.82 3.02 3.5 2.87 1.12-.01 2.19-.66 2.77-1.61.19-.33.4-.67.41-1.06.1-1.79.06-3.57.07-5.36.01-4.03-.01-8.05.02-12.07z" />
+              </svg>
+            </a>
+            <a href="#" aria-label="Twitter">
+              <svg viewBox="0 0 24 24">
+                <path
+                  d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z" />
+              </svg>
+            </a>
+            <a href="#" aria-label="LinkedIn">
+              <svg viewBox="0 0 24 24">
+                <path
+                  d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z" />
+              </svg>
+            </a>
+          </div>
+        </div>
+        <div class="footer-col">
+          <h4>Experiences</h4>
+          <ul>
+            <li><a href="#">Dinners</a></li>
+            <li><a href="#">Drinks</a></li>
+            <li><a href="#">Brunch</a></li>
+            <li><a href="#">Private Events</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Cities</h4>
+          <ul>
+            <li><a href="#">Paris</a></li>
+            <li><a href="#">London</a></li>
+            <li><a href="#">Berlin</a></li>
+            <li><a href="#">Barcelona</a></li>
+            <li><a href="#">All Cities</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Support</h4>
+          <ul>
+            <li><a href="#">Help Center</a></li>
+            <li><a href="#">Contact Us</a></li>
+            <li><a href="#">Safety</a></li>
+            <li><a href="#">Accessibility</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Company</h4>
+          <ul>
+            <li><a href="#">About</a></li>
+            <li><a href="#">Careers</a></li>
+            <li><a href="#">Press</a></li>
+            <li><a href="#">Blog</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2026 DineLoop. All rights reserved.</p>
+        <div class="footer-bottom-links">
+          <a href="#">Privacy Policy</a>
+          <a href="#">Terms of Service</a>
+          <a href="#">Cookie Settings</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+
+</html>
